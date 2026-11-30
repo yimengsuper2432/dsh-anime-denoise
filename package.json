@@ -1,0 +1,42 @@
+{
+  "name": "dsh-anime-denoise",
+  "version": "0.2.0",
+  "private": false,
+  "type": "module",
+  "description": "ESRGAN/CUGAN 缩 60% + L0 平滑，去 GPT 二次元图的鱼鳞纹。",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yimengsuper2432/dsh-anime-denoise.git"
+  },
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "skills",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "anime",
+    "denoise",
+    "gpt-image",
+    "esrgan"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

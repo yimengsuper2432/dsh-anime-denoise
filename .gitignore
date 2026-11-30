@@ -1,0 +1,18 @@
+# dependencies
+node_modules/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# backups / logs / temp
+*.bak
+*.bak-*
+*.log
+.tmp*/
+
+# model weights downloaded at runtime
+models/*.pth
+models/*.onnx
+*.part
